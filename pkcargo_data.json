@@ -1,7 +1,7 @@
 [
   {
     "detail_url": "https://member.pkcargo.com/shops/12935",
-    "scraped_at": "23/12/2026 03:41:51",
+    "scraped_at": "23/12/2026 04:01:25",
     "order_id": "PN-1275#S12935",
     "date": "23/12/2026 10:33",
     "status": "สถานะ: กำลังตรวจสอบ",
@@ -47,7 +47,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12934",
-    "scraped_at": "23/12/2026 03:41:51",
+    "scraped_at": "23/12/2026 04:01:25",
     "order_id": "PN-1275#S12934",
     "date": "23/12/2026 10:07",
     "status": "สถานะ: กำลังตรวจสอบ",
@@ -93,7 +93,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12933",
-    "scraped_at": "23/12/2026 03:41:53",
+    "scraped_at": "23/12/2026 04:01:27",
     "order_id": "PN-1275#S12933",
     "date": "22/12/2026 16:58",
     "status": "สถานะ: รอชำระเงิน",
@@ -195,11 +195,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12931",
-    "scraped_at": "23/12/2026 03:41:53",
+    "scraped_at": "23/12/2026 04:01:27",
     "order_id": "PN-1275#S12931",
     "date": "22/12/2026 16:12",
     "status": "สถานะ: รอชำระเงิน",
@@ -258,7 +258,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12930",
-    "scraped_at": "23/12/2026 03:41:55",
+    "scraped_at": "23/12/2026 04:01:29",
     "order_id": "PN-1275#S12930",
     "date": "22/12/2026 16:10",
     "status": "สถานะ: กำลังตรวจสอบ",
@@ -304,7 +304,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12929",
-    "scraped_at": "23/12/2026 03:41:55",
+    "scraped_at": "23/12/2026 04:01:29",
     "order_id": "PN-1275#S12929",
     "date": "22/12/2026 16:09",
     "status": "สถานะ: รอชำระเงิน",
@@ -350,7 +350,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12928",
-    "scraped_at": "23/12/2026 03:41:57",
+    "scraped_at": "23/12/2026 04:01:31",
     "order_id": "PN-1275#S12928",
     "date": "22/12/2026 16:08",
     "status": "สถานะ: รอชำระเงิน",
@@ -409,7 +409,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12927",
-    "scraped_at": "23/12/2026 03:41:57",
+    "scraped_at": "23/12/2026 04:01:31",
     "order_id": "PN-1275#S12927",
     "date": "22/12/2026 15:57",
     "status": "สถานะ: รอชำระเงิน",
@@ -468,7 +468,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12925",
-    "scraped_at": "23/12/2026 03:41:59",
+    "scraped_at": "23/12/2026 04:01:33",
     "order_id": "PN-1275#S12925",
     "date": "22/12/2026 15:51",
     "status": "สถานะ: รอชำระเงิน",
@@ -513,7 +513,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12924",
-    "scraped_at": "23/12/2026 03:41:59",
+    "scraped_at": "23/12/2026 04:01:33",
     "order_id": "PN-1275#S12924",
     "date": "22/12/2026 14:55",
     "status": "สถานะ: รอชำระเงิน",
@@ -559,7 +559,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12923",
-    "scraped_at": "23/12/2026 03:42:01",
+    "scraped_at": "23/12/2026 04:01:35",
     "order_id": "PN-1275#S12923",
     "date": "22/12/2026 13:46",
     "status": "สถานะ: รอชำระเงิน",
@@ -644,7 +644,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12922",
-    "scraped_at": "23/12/2026 03:42:01",
+    "scraped_at": "23/12/2026 04:01:35",
     "order_id": "PN-1275#S12922",
     "date": "22/12/2026 13:23",
     "status": "สถานะ: รอชำระเงิน",
@@ -690,7 +690,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12919",
-    "scraped_at": "23/12/2026 03:42:03",
+    "scraped_at": "23/12/2026 04:01:36",
     "order_id": "PN-1275#S12919",
     "date": "22/12/2026 12:00",
     "status": "สถานะ: รอชำระเงิน",
@@ -788,7 +788,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12920",
-    "scraped_at": "23/12/2026 03:42:04",
+    "scraped_at": "23/12/2026 04:01:37",
     "order_id": "PN-1275#S12920",
     "date": "22/12/2026 12:00",
     "status": "สถานะ: รอชำระเงิน",
@@ -847,7 +847,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12918",
-    "scraped_at": "23/12/2026 03:42:06",
+    "scraped_at": "23/12/2026 04:01:39",
     "order_id": "PN-1275#S12918",
     "date": "22/12/2026 11:56",
     "status": "สถานะ: รอชำระเงิน",
@@ -984,7 +984,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12917",
-    "scraped_at": "23/12/2026 03:42:06",
+    "scraped_at": "23/12/2026 04:01:39",
     "order_id": "PN-1275#S12917",
     "date": "22/12/2026 11:46",
     "status": "สถานะ: รอชำระเงิน",
@@ -1069,7 +1069,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12916",
-    "scraped_at": "23/12/2026 03:42:09",
+    "scraped_at": "23/12/2026 04:01:41",
     "order_id": "PN-1275#S12916",
     "date": "22/12/2026 11:23",
     "status": "สถานะ: รอชำระเงิน",
@@ -1154,7 +1154,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12915",
-    "scraped_at": "23/12/2026 03:42:08",
+    "scraped_at": "23/12/2026 04:01:41",
     "order_id": "PN-1275#S12915",
     "date": "22/12/2026 11:15",
     "status": "สถานะ: รอชำระเงิน",
@@ -1200,7 +1200,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12914",
-    "scraped_at": "23/12/2026 03:42:11",
+    "scraped_at": "23/12/2026 04:01:43",
     "order_id": "PN-1275#S12914",
     "date": "22/12/2026 10:21",
     "status": "สถานะ: รอชำระเงิน",
@@ -1246,7 +1246,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12913",
-    "scraped_at": "23/12/2026 03:42:10",
+    "scraped_at": "23/12/2026 04:01:42",
     "order_id": "PN-1275#S12913",
     "date": "22/12/2026 10:11",
     "status": "สถานะ: รอชำระเงิน",
@@ -1305,7 +1305,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12912",
-    "scraped_at": "23/12/2026 03:42:13",
+    "scraped_at": "23/12/2026 04:01:45",
     "order_id": "PN-1275#S12912",
     "date": "22/12/2026 10:04",
     "status": "สถานะ: รอชำระเงิน",
@@ -1393,11 +1393,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12903",
-    "scraped_at": "23/12/2026 03:42:12",
+    "scraped_at": "23/12/2026 04:01:44",
     "order_id": "PN-1275#S12903",
     "date": "21/12/2026 16:55",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -1443,7 +1443,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12900",
-    "scraped_at": "23/12/2026 03:42:14",
+    "scraped_at": "23/12/2026 04:01:46",
     "order_id": "PN-1275#S12900",
     "date": "21/12/2026 16:49",
     "status": "สถานะ: รอชำระเงิน",
@@ -1489,7 +1489,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12897",
-    "scraped_at": "23/12/2026 03:42:16",
+    "scraped_at": "23/12/2026 04:01:48",
     "order_id": "PN-1275#S12897",
     "date": "21/12/2026 16:49",
     "status": "สถานะ: รอชำระเงิน",
@@ -1535,7 +1535,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12901",
-    "scraped_at": "23/12/2026 03:42:15",
+    "scraped_at": "23/12/2026 04:01:46",
     "order_id": "PN-1275#S12901",
     "date": "21/12/2026 16:49",
     "status": "สถานะ: รอชำระเงิน",
@@ -1581,7 +1581,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12899",
-    "scraped_at": "23/12/2026 03:42:17",
+    "scraped_at": "23/12/2026 04:01:48",
     "order_id": "PN-1275#S12899",
     "date": "21/12/2026 16:49",
     "status": "สถานะ: รอชำระเงิน",
@@ -1640,7 +1640,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12893",
-    "scraped_at": "23/12/2026 03:42:19",
+    "scraped_at": "23/12/2026 04:01:50",
     "order_id": "PN-1275#S12893",
     "date": "21/12/2026 11:08",
     "status": "สถานะ: รอชำระเงิน",
@@ -1699,7 +1699,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12892",
-    "scraped_at": "23/12/2026 03:42:18",
+    "scraped_at": "23/12/2026 04:01:49",
     "order_id": "PN-1275#S12892",
     "date": "21/12/2026 10:56",
     "status": "สถานะ: รอชำระเงิน",
@@ -1758,7 +1758,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12891",
-    "scraped_at": "23/12/2026 03:42:21",
+    "scraped_at": "23/12/2026 04:01:52",
     "order_id": "PN-1275#S12891",
     "date": "21/12/2026 10:51",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -1856,7 +1856,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12890",
-    "scraped_at": "23/12/2026 03:42:20",
+    "scraped_at": "23/12/2026 04:01:51",
     "order_id": "PN-1275#S12890",
     "date": "21/12/2026 10:49",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -1954,7 +1954,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12889",
-    "scraped_at": "23/12/2026 03:42:24",
+    "scraped_at": "23/12/2026 04:01:54",
     "order_id": "PN-1275#S12889",
     "date": "21/12/2026 10:37",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -2039,7 +2039,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12888",
-    "scraped_at": "23/12/2026 03:42:23",
+    "scraped_at": "23/12/2026 04:01:53",
     "order_id": "PN-1275#S12888",
     "date": "21/12/2026 10:35",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -2267,7 +2267,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12887",
-    "scraped_at": "23/12/2026 03:42:26",
+    "scraped_at": "23/12/2026 04:01:56",
     "order_id": "PN-1275#S12887",
     "date": "21/12/2026 10:34",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -2352,7 +2352,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12881",
-    "scraped_at": "23/12/2026 03:42:27",
+    "scraped_at": "23/12/2026 04:01:56",
     "order_id": "PN-1275#S12881",
     "date": "19/12/2026 11:43",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -2398,7 +2398,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12880",
-    "scraped_at": "23/12/2026 03:42:28",
+    "scraped_at": "23/12/2026 04:01:58",
     "order_id": "PN-1275#S12880",
     "date": "19/12/2026 11:19",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -2470,7 +2470,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12878",
-    "scraped_at": "23/12/2026 03:42:29",
+    "scraped_at": "23/12/2026 04:01:58",
     "order_id": "PN-1275#S12878",
     "date": "18/12/2026 14:12",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -2516,7 +2516,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12862",
-    "scraped_at": "23/12/2026 03:42:31",
+    "scraped_at": "23/12/2026 04:02:00",
     "order_id": "PN-1275#S12862",
     "date": "16/12/2026 08:20",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -2658,7 +2658,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12861",
-    "scraped_at": "23/12/2026 03:42:31",
+    "scraped_at": "23/12/2026 04:02:00",
     "order_id": "PN-1275#S12861",
     "date": "15/12/2026 13:20",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -2804,7 +2804,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12858",
-    "scraped_at": "23/12/2026 03:42:35",
+    "scraped_at": "23/12/2026 04:02:04",
     "order_id": "PN-1275#S12858",
     "date": "15/12/2026 11:55",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -2863,7 +2863,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12857",
-    "scraped_at": "23/12/2026 03:42:37",
+    "scraped_at": "23/12/2026 04:02:05",
     "order_id": "PN-1275#S12857",
     "date": "15/12/2026 11:46",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -2953,7 +2953,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12855",
-    "scraped_at": "23/12/2026 03:42:37",
+    "scraped_at": "23/12/2026 04:02:06",
     "order_id": "PN-1275#S12855",
     "date": "15/12/2026 11:31",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -3025,7 +3025,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12853",
-    "scraped_at": "23/12/2026 03:42:41",
+    "scraped_at": "23/12/2026 04:02:09",
     "order_id": "PN-1275#S12853",
     "date": "15/12/2026 11:18",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -3102,7 +3102,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12852",
-    "scraped_at": "23/12/2026 03:42:40",
+    "scraped_at": "23/12/2026 04:02:08",
     "order_id": "PN-1275#S12852",
     "date": "15/12/2026 11:06",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -3313,11 +3313,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12850",
-    "scraped_at": "23/12/2026 03:42:44",
+    "scraped_at": "23/12/2026 04:02:12",
     "order_id": "PN-1275#S12850",
     "date": "15/12/2026 10:33",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -3389,7 +3389,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12849",
-    "scraped_at": "23/12/2026 03:42:44",
+    "scraped_at": "23/12/2026 04:02:11",
     "order_id": "PN-1275#S12849",
     "date": "14/12/2026 17:23",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -3518,7 +3518,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12848",
-    "scraped_at": "23/12/2026 03:42:47",
+    "scraped_at": "23/12/2026 04:02:14",
     "order_id": "PN-1275#S12848",
     "date": "14/12/2026 17:21",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -3595,7 +3595,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12847",
-    "scraped_at": "23/12/2026 03:42:48",
+    "scraped_at": "23/12/2026 04:02:15",
     "order_id": "PN-1275#S12847",
     "date": "14/12/2026 17:20",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -3672,7 +3672,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12846",
-    "scraped_at": "23/12/2026 03:42:51",
+    "scraped_at": "23/12/2026 04:02:17",
     "order_id": "PN-1275#S12846",
     "date": "14/12/2026 17:19",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -3818,11 +3818,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12844",
-    "scraped_at": "23/12/2026 03:42:52",
+    "scraped_at": "23/12/2026 04:02:19",
     "order_id": "PN-1275#S12844",
     "date": "14/12/2026 16:45",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -3881,7 +3881,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12843",
-    "scraped_at": "23/12/2026 03:42:55",
+    "scraped_at": "23/12/2026 04:02:21",
     "order_id": "PN-1275#S12843",
     "date": "14/12/2026 16:44",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -3927,7 +3927,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12842",
-    "scraped_at": "23/12/2026 03:42:54",
+    "scraped_at": "23/12/2026 04:02:20",
     "order_id": "PN-1275#S12842",
     "date": "14/12/2026 16:41",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -4142,7 +4142,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12836",
@@ -4241,11 +4241,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12835",
-    "scraped_at": "23/12/2026 03:42:57",
+    "scraped_at": "23/12/2026 04:02:23",
     "order_id": "PN-1275#S12835",
     "date": "14/12/2026 14:47",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -4547,7 +4547,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12834",
-    "scraped_at": "23/12/2026 03:43:00",
+    "scraped_at": "23/12/2026 04:02:26",
     "order_id": "PN-1275#S12834",
     "date": "14/12/2026 14:31",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -4593,7 +4593,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12833",
-    "scraped_at": "23/12/2026 03:43:05",
+    "scraped_at": "23/12/2026 04:02:29",
     "order_id": "PN-1275#S12833",
     "date": "14/12/2026 14:29",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -4670,7 +4670,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12832",
-    "scraped_at": "23/12/2026 03:43:02",
+    "scraped_at": "23/12/2026 04:02:28",
     "order_id": "PN-1275#S12832",
     "date": "14/12/2026 14:08",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -4760,7 +4760,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12827",
-    "scraped_at": "23/12/2026 03:43:08",
+    "scraped_at": "23/12/2026 04:02:33",
     "order_id": "PN-1275#S12827",
     "date": "14/12/2026 11:57",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -4893,11 +4893,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12825",
-    "scraped_at": "23/12/2026 03:43:06",
+    "scraped_at": "23/12/2026 04:02:32",
     "order_id": "PN-1275#S12825",
     "date": "14/12/2026 11:23",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -4987,7 +4987,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12824",
-    "scraped_at": "23/12/2026 03:43:12",
+    "scraped_at": "23/12/2026 04:02:36",
     "order_id": "PN-1275#S12824",
     "date": "14/12/2026 11:20",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -5064,7 +5064,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12823",
-    "scraped_at": "23/12/2026 03:43:10",
+    "scraped_at": "23/12/2026 04:02:35",
     "order_id": "PN-1275#S12823",
     "date": "14/12/2026 10:54",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -5141,7 +5141,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12821",
-    "scraped_at": "23/12/2026 03:43:14",
+    "scraped_at": "23/12/2026 04:02:38",
     "order_id": "PN-1275#S12821",
     "date": "14/12/2026 10:49",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -5248,7 +5248,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12822",
-    "scraped_at": "23/12/2026 03:43:16",
+    "scraped_at": "23/12/2026 04:02:40",
     "order_id": "PN-1275#S12822",
     "date": "14/12/2026 10:49",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -5294,10 +5294,10 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12820",
-    "scraped_at": "23/12/2026 03:43:18",
+    "scraped_at": "23/12/2026 04:02:42",
     "order_id": "PN-1275#S12820",
     "date": "14/12/2026 10:44",
-    "status": "สถานะ: รอเลขขนส่ง",
+    "status": "สถานะ: สั่งซื้อสำเร็จ",
     "shipping_type": "เรือ",
     "order_note": null,
     "summary": {
@@ -5555,7 +5555,188 @@
           "total_all_thb": "฿129,759.00",
           "discount_thb": "฿0.00"
         },
-        "tracking_numbers": []
+        "tracking_numbers": [
+          {
+            "tracking_url": "https://member.pkcargo.com/forwarders/items/track?track=XF0082400889-%E4%BF%A1%E4%B8%B0-1%2F11",
+            "tracking_id": "เลขพัสดุ : XF0082400889-信丰-1/11",
+            "date": "23/12/26 : 10:57",
+            "status": "สถานะ: รอพัสดุเข้าโกดัง",
+            "product_description": null,
+            "note": null,
+            "box_type": "1",
+            "width": "0.00",
+            "length": "0.00",
+            "height": "0.00",
+            "weight": "0.00",
+            "volume": "0.0000",
+            "shipping_fee": "0.00",
+            "crate_fee": "0.00",
+            "check_fee": "0.00",
+            "other_fee": "0.00",
+            "discount": "0.00",
+            "total": "0.00",
+            "product_type": "ทั่วไป",
+            "shipped_by": "เรือ",
+            "calculated_by": "-",
+            "shipping_rate": "0.00",
+            "total_net_thb": "0.00",
+            "lot_id": null,
+            "lot_container_close": null,
+            "lot_status": null,
+            "lot_departed_china": null,
+            "lot_arrived_thai": null
+          },
+          {
+            "tracking_url": "https://member.pkcargo.com/forwarders/items/track?track=XF0082400889-%E4%BF%A1%E4%B8%B0-2-4%2F11",
+            "tracking_id": "เลขพัสดุ : XF0082400889-信丰-2-4/11",
+            "date": "23/12/26 : 10:57",
+            "status": "สถานะ: รอพัสดุเข้าโกดัง",
+            "product_description": null,
+            "note": null,
+            "box_type": "1",
+            "width": "0.00",
+            "length": "0.00",
+            "height": "0.00",
+            "weight": "0.00",
+            "volume": "0.0000",
+            "shipping_fee": "0.00",
+            "crate_fee": "0.00",
+            "check_fee": "0.00",
+            "other_fee": "0.00",
+            "discount": "0.00",
+            "total": "0.00",
+            "product_type": "ทั่วไป",
+            "shipped_by": "เรือ",
+            "calculated_by": "-",
+            "shipping_rate": "0.00",
+            "total_net_thb": "0.00",
+            "lot_id": null,
+            "lot_container_close": null,
+            "lot_status": null,
+            "lot_departed_china": null,
+            "lot_arrived_thai": null
+          },
+          {
+            "tracking_url": "https://member.pkcargo.com/forwarders/items/track?track=XF0082400889-%E4%BF%A1%E4%B8%B0-5-7%2F11",
+            "tracking_id": "เลขพัสดุ : XF0082400889-信丰-5-7/11",
+            "date": "23/12/26 : 10:57",
+            "status": "สถานะ: รอพัสดุเข้าโกดัง",
+            "product_description": null,
+            "note": null,
+            "box_type": "1",
+            "width": "0.00",
+            "length": "0.00",
+            "height": "0.00",
+            "weight": "0.00",
+            "volume": "0.0000",
+            "shipping_fee": "0.00",
+            "crate_fee": "0.00",
+            "check_fee": "0.00",
+            "other_fee": "0.00",
+            "discount": "0.00",
+            "total": "0.00",
+            "product_type": "ทั่วไป",
+            "shipped_by": "เรือ",
+            "calculated_by": "-",
+            "shipping_rate": "0.00",
+            "total_net_thb": "0.00",
+            "lot_id": null,
+            "lot_container_close": null,
+            "lot_status": null,
+            "lot_departed_china": null,
+            "lot_arrived_thai": null
+          },
+          {
+            "tracking_url": "https://member.pkcargo.com/forwarders/items/track?track=XF0082400889-%E4%BF%A1%E4%B8%B0-8-9%2F11",
+            "tracking_id": "เลขพัสดุ : XF0082400889-信丰-8-9/11",
+            "date": "23/12/26 : 10:57",
+            "status": "สถานะ: รอพัสดุเข้าโกดัง",
+            "product_description": null,
+            "note": null,
+            "box_type": "1",
+            "width": "0.00",
+            "length": "0.00",
+            "height": "0.00",
+            "weight": "0.00",
+            "volume": "0.0000",
+            "shipping_fee": "0.00",
+            "crate_fee": "0.00",
+            "check_fee": "0.00",
+            "other_fee": "0.00",
+            "discount": "0.00",
+            "total": "0.00",
+            "product_type": "ทั่วไป",
+            "shipped_by": "เรือ",
+            "calculated_by": "-",
+            "shipping_rate": "0.00",
+            "total_net_thb": "0.00",
+            "lot_id": null,
+            "lot_container_close": null,
+            "lot_status": null,
+            "lot_departed_china": null,
+            "lot_arrived_thai": null
+          },
+          {
+            "tracking_url": "https://member.pkcargo.com/forwarders/items/track?track=XF0082400889-%E4%BF%A1%E4%B8%B0-10%2F11",
+            "tracking_id": "เลขพัสดุ : XF0082400889-信丰-10/11",
+            "date": "23/12/26 : 10:57",
+            "status": "สถานะ: รอพัสดุเข้าโกดัง",
+            "product_description": null,
+            "note": null,
+            "box_type": "1",
+            "width": "0.00",
+            "length": "0.00",
+            "height": "0.00",
+            "weight": "0.00",
+            "volume": "0.0000",
+            "shipping_fee": "0.00",
+            "crate_fee": "0.00",
+            "check_fee": "0.00",
+            "other_fee": "0.00",
+            "discount": "0.00",
+            "total": "0.00",
+            "product_type": "ทั่วไป",
+            "shipped_by": "เรือ",
+            "calculated_by": "-",
+            "shipping_rate": "0.00",
+            "total_net_thb": "0.00",
+            "lot_id": null,
+            "lot_container_close": null,
+            "lot_status": null,
+            "lot_departed_china": null,
+            "lot_arrived_thai": null
+          },
+          {
+            "tracking_url": "https://member.pkcargo.com/forwarders/items/track?track=XF0082400889-%E4%BF%A1%E4%B8%B0-11%2F11",
+            "tracking_id": "เลขพัสดุ : XF0082400889-信丰-11/11",
+            "date": "23/12/26 : 10:57",
+            "status": "สถานะ: รอพัสดุเข้าโกดัง",
+            "product_description": null,
+            "note": null,
+            "box_type": "1",
+            "width": "0.00",
+            "length": "0.00",
+            "height": "0.00",
+            "weight": "0.00",
+            "volume": "0.0000",
+            "shipping_fee": "0.00",
+            "crate_fee": "0.00",
+            "check_fee": "0.00",
+            "other_fee": "0.00",
+            "discount": "0.00",
+            "total": "0.00",
+            "product_type": "ทั่วไป",
+            "shipped_by": "เรือ",
+            "calculated_by": "-",
+            "shipping_rate": "0.00",
+            "total_net_thb": "0.00",
+            "lot_id": null,
+            "lot_container_close": null,
+            "lot_status": null,
+            "lot_departed_china": null,
+            "lot_arrived_thai": null
+          }
+        ]
       }
     ]
   },
@@ -5630,11 +5811,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12817",
-    "scraped_at": "23/12/2026 03:43:20",
+    "scraped_at": "23/12/2026 04:02:43",
     "order_id": "PN-1275#S12817",
     "date": "14/12/2026 10:29",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -5905,11 +6086,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12815",
-    "scraped_at": "23/12/2026 03:43:22",
+    "scraped_at": "23/12/2026 04:02:55",
     "order_id": "PN-1275#S12815",
     "date": "14/12/2026 09:42",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -6012,7 +6193,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12812",
-    "scraped_at": "23/12/2026 03:43:22",
+    "scraped_at": "23/12/2026 04:02:45",
     "order_id": "PN-1275#S12812",
     "date": "13/12/2026 19:49",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -6154,7 +6335,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12811",
-    "scraped_at": "23/12/2026 03:43:26",
+    "scraped_at": "23/12/2026 04:02:58",
     "order_id": "PN-1275#S12811",
     "date": "13/12/2026 19:41",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -6213,7 +6394,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12810",
-    "scraped_at": "23/12/2026 03:43:27",
+    "scraped_at": "23/12/2026 04:02:49",
     "order_id": "PN-1275#S12810",
     "date": "13/12/2026 19:33",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -6316,7 +6497,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12807",
-    "scraped_at": "23/12/2026 03:43:29",
+    "scraped_at": "23/12/2026 04:03:00",
     "order_id": "PN-1275#S12807",
     "date": "12/12/2026 17:19",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -6423,7 +6604,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12806",
-    "scraped_at": "23/12/2026 03:43:31",
+    "scraped_at": "23/12/2026 04:02:53",
     "order_id": "PN-1275#S12806",
     "date": "12/12/2026 15:01",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -6552,7 +6733,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12805",
-    "scraped_at": "23/12/2026 03:43:34",
+    "scraped_at": "23/12/2026 04:03:05",
     "order_id": "PN-1275#S12805",
     "date": "12/12/2026 14:54",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -6592,7 +6773,38 @@
           "total_all_thb": "฿12,705.00",
           "discount_thb": "฿0.00"
         },
-        "tracking_numbers": []
+        "tracking_numbers": [
+          {
+            "tracking_url": "https://member.pkcargo.com/forwarders/items/track?track=300758905-%E9%9F%B5%E8%BE%BE",
+            "tracking_id": "เลขพัสดุ : 300758905-韵达",
+            "date": "23/12/26 : 11:02",
+            "status": "สถานะ: รอพัสดุเข้าโกดัง",
+            "product_description": null,
+            "note": null,
+            "box_type": "1",
+            "width": "0.00",
+            "length": "0.00",
+            "height": "0.00",
+            "weight": "0.00",
+            "volume": "0.0000",
+            "shipping_fee": "0.00",
+            "crate_fee": "0.00",
+            "check_fee": "0.00",
+            "other_fee": "0.00",
+            "discount": "0.00",
+            "total": "0.00",
+            "product_type": "ทั่วไป",
+            "shipped_by": "เรือ",
+            "calculated_by": "-",
+            "shipping_rate": "0.00",
+            "total_net_thb": "0.00",
+            "lot_id": null,
+            "lot_container_close": null,
+            "lot_status": null,
+            "lot_departed_china": null,
+            "lot_arrived_thai": null
+          }
+        ]
       }
     ]
   },
@@ -6667,7 +6879,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12802",
@@ -6727,11 +6939,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12801",
-    "scraped_at": "23/12/2026 03:43:35",
+    "scraped_at": "23/12/2026 04:02:57",
     "order_id": "PN-1275#S12801",
     "date": "12/12/2026 13:52",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -6860,7 +7072,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12799",
-    "scraped_at": "23/12/2026 03:43:36",
+    "scraped_at": "23/12/2026 04:03:09",
     "order_id": "PN-1275#S12799",
     "date": "12/12/2026 13:51",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -7084,11 +7296,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12789",
-    "scraped_at": "23/12/2026 03:43:39",
+    "scraped_at": "23/12/2026 04:03:00",
     "order_id": "PN-1275#S12789",
     "date": "10/12/2026 17:22",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -7134,7 +7346,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12788",
-    "scraped_at": "23/12/2026 03:43:40",
+    "scraped_at": "23/12/2026 04:03:12",
     "order_id": "PN-1275#S12788",
     "date": "10/12/2026 17:20",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -7193,7 +7405,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12787",
-    "scraped_at": "23/12/2026 03:43:42",
+    "scraped_at": "23/12/2026 04:03:02",
     "order_id": "PN-1275#S12787",
     "date": "10/12/2026 17:03",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -7720,7 +7932,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12786",
-    "scraped_at": "23/12/2026 03:43:43",
+    "scraped_at": "23/12/2026 04:03:14",
     "order_id": "PN-1275#S12786",
     "date": "10/12/2026 16:50",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -7810,7 +8022,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12785",
-    "scraped_at": "23/12/2026 03:43:49",
+    "scraped_at": "23/12/2026 04:03:07",
     "order_id": "PN-1275#S12785",
     "date": "10/12/2026 16:41",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8030,7 +8242,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12784",
-    "scraped_at": "23/12/2026 03:43:47",
+    "scraped_at": "23/12/2026 04:03:18",
     "order_id": "PN-1275#S12784",
     "date": "10/12/2026 16:06",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8107,7 +8319,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12775",
-    "scraped_at": "23/12/2026 03:43:55",
+    "scraped_at": "23/12/2026 04:03:11",
     "order_id": "PN-1275#S12775",
     "date": "10/12/2026 14:36",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8184,7 +8396,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12774",
-    "scraped_at": "23/12/2026 03:43:51",
+    "scraped_at": "23/12/2026 04:03:21",
     "order_id": "PN-1275#S12774",
     "date": "10/12/2026 14:34",
     "status": "สถานะ: รอเลขขนส่ง",
@@ -8243,7 +8455,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12766",
-    "scraped_at": "23/12/2026 03:43:58",
+    "scraped_at": "23/12/2026 04:03:15",
     "order_id": "PN-1275#S12766",
     "date": "10/12/2026 13:43",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8350,7 +8562,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12764",
-    "scraped_at": "23/12/2026 03:43:53",
+    "scraped_at": "23/12/2026 04:03:23",
     "order_id": "PN-1275#S12764",
     "date": "10/12/2026 13:37",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8440,7 +8652,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12763",
-    "scraped_at": "23/12/2026 03:44:04",
+    "scraped_at": "23/12/2026 04:03:20",
     "order_id": "PN-1275#S12763",
     "date": "10/12/2026 13:23",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8517,7 +8729,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12762",
-    "scraped_at": "23/12/2026 03:43:57",
+    "scraped_at": "23/12/2026 04:03:26",
     "order_id": "PN-1275#S12762",
     "date": "10/12/2026 13:21",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8637,11 +8849,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12760",
-    "scraped_at": "23/12/2026 03:44:08",
+    "scraped_at": "23/12/2026 04:03:23",
     "order_id": "PN-1275#S12760",
     "date": "10/12/2026 13:18",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8808,7 +9020,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12755",
-    "scraped_at": "23/12/2026 03:44:00",
+    "scraped_at": "23/12/2026 04:03:30",
     "order_id": "PN-1275#S12755",
     "date": "08/12/2026 16:17",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8885,7 +9097,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12753",
-    "scraped_at": "23/12/2026 03:44:17",
+    "scraped_at": "23/12/2026 04:03:32",
     "order_id": "PN-1275#S12753",
     "date": "08/12/2026 16:12",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -8961,7 +9173,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12752",
-    "scraped_at": "23/12/2026 03:44:04",
+    "scraped_at": "23/12/2026 04:03:33",
     "order_id": "PN-1275#S12752",
     "date": "08/12/2026 16:11",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -9038,7 +9250,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12750",
-    "scraped_at": "23/12/2026 03:44:21",
+    "scraped_at": "23/12/2026 04:03:35",
     "order_id": "PN-1275#S12750",
     "date": "08/12/2026 16:10",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -9115,7 +9327,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12749",
-    "scraped_at": "23/12/2026 03:44:08",
+    "scraped_at": "23/12/2026 04:03:37",
     "order_id": "PN-1275#S12749",
     "date": "08/12/2026 16:08",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -9192,7 +9404,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12744",
-    "scraped_at": "23/12/2026 03:44:24",
+    "scraped_at": "23/12/2026 04:03:39",
     "order_id": "PN-1275#S12744",
     "date": "08/12/2026 15:48",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -9282,7 +9494,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12743",
-    "scraped_at": "23/12/2026 03:44:12",
+    "scraped_at": "23/12/2026 04:03:40",
     "order_id": "PN-1275#S12743",
     "date": "08/12/2026 15:46",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -9359,7 +9571,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12742",
-    "scraped_at": "23/12/2026 03:44:28",
+    "scraped_at": "23/12/2026 04:03:42",
     "order_id": "PN-1275#S12742",
     "date": "08/12/2026 15:41",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -9465,7 +9677,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12734",
-    "scraped_at": "23/12/2026 03:44:15",
+    "scraped_at": "23/12/2026 04:03:43",
     "order_id": "PN-1275#S12734",
     "date": "07/12/2026 18:18",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -9542,7 +9754,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12733",
-    "scraped_at": "23/12/2026 03:44:34",
+    "scraped_at": "23/12/2026 04:03:47",
     "order_id": "PN-1275#S12733",
     "date": "07/12/2026 18:17",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -9692,11 +9904,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12727",
-    "scraped_at": "23/12/2026 03:44:19",
+    "scraped_at": "23/12/2026 04:03:47",
     "order_id": "PN-1275#S12727",
     "date": "04/12/2026 15:38",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -9742,7 +9954,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12726",
-    "scraped_at": "23/12/2026 03:44:39",
+    "scraped_at": "23/12/2026 04:03:52",
     "order_id": "PN-1275#S12726",
     "date": "04/12/2026 15:19",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -9788,7 +10000,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12725",
-    "scraped_at": "23/12/2026 03:44:21",
+    "scraped_at": "23/12/2026 04:03:49",
     "order_id": "PN-1275#S12725",
     "date": "04/12/2026 15:14",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -9834,7 +10046,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12724",
-    "scraped_at": "23/12/2026 03:44:41",
+    "scraped_at": "23/12/2026 04:03:54",
     "order_id": "PN-1275#S12724",
     "date": "04/12/2026 14:53",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -9880,7 +10092,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12722",
-    "scraped_at": "23/12/2026 03:44:43",
+    "scraped_at": "23/12/2026 04:03:56",
     "order_id": "PN-1275#S12722",
     "date": "04/12/2026 14:50",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -9939,7 +10151,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12723",
-    "scraped_at": "23/12/2026 03:44:23",
+    "scraped_at": "23/12/2026 04:03:50",
     "order_id": "PN-1275#S12723",
     "date": "04/12/2026 14:50",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10024,7 +10236,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12721",
-    "scraped_at": "23/12/2026 03:44:25",
+    "scraped_at": "23/12/2026 04:03:52",
     "order_id": "PN-1275#S12721",
     "date": "04/12/2026 14:15",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10070,7 +10282,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12720",
-    "scraped_at": "23/12/2026 03:44:45",
+    "scraped_at": "23/12/2026 04:03:58",
     "order_id": "PN-1275#S12720",
     "date": "04/12/2026 12:00",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10116,7 +10328,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12719",
-    "scraped_at": "23/12/2026 03:44:27",
+    "scraped_at": "23/12/2026 04:03:54",
     "order_id": "PN-1275#S12719",
     "date": "04/12/2026 11:59",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10162,7 +10374,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12718",
-    "scraped_at": "23/12/2026 03:44:47",
+    "scraped_at": "23/12/2026 04:03:59",
     "order_id": "PN-1275#S12718",
     "date": "04/12/2026 11:37",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10208,7 +10420,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12708",
-    "scraped_at": "23/12/2026 03:44:49",
+    "scraped_at": "23/12/2026 04:04:01",
     "order_id": "PN-1275#S12708",
     "date": "02/12/2026 15:31",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10254,7 +10466,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12709",
-    "scraped_at": "23/12/2026 03:44:29",
+    "scraped_at": "23/12/2026 04:03:56",
     "order_id": "PN-1275#S12709",
     "date": "02/12/2026 15:31",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10313,7 +10525,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12707",
-    "scraped_at": "23/12/2026 03:44:31",
+    "scraped_at": "23/12/2026 04:03:58",
     "order_id": "PN-1275#S12707",
     "date": "02/12/2026 15:06",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -10390,7 +10602,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12706",
-    "scraped_at": "23/12/2026 03:44:51",
+    "scraped_at": "23/12/2026 04:04:03",
     "order_id": "PN-1275#S12706",
     "date": "02/12/2026 15:04",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -10480,7 +10692,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12702",
-    "scraped_at": "23/12/2026 03:44:35",
+    "scraped_at": "23/12/2026 04:04:01",
     "order_id": "PN-1275#S12702",
     "date": "01/12/2026 17:14",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10526,7 +10738,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12700",
-    "scraped_at": "23/12/2026 03:44:55",
+    "scraped_at": "23/12/2026 04:04:07",
     "order_id": "PN-1275#S12700",
     "date": "01/12/2026 16:18",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10572,7 +10784,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12697",
-    "scraped_at": "23/12/2026 03:44:57",
+    "scraped_at": "23/12/2026 04:04:09",
     "order_id": "PN-1275#S12697",
     "date": "01/12/2026 11:32",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -10675,7 +10887,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12698",
-    "scraped_at": "23/12/2026 03:44:37",
+    "scraped_at": "23/12/2026 04:04:03",
     "order_id": "PN-1275#S12698",
     "date": "01/12/2026 11:32",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -10791,7 +11003,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12696",
-    "scraped_at": "23/12/2026 03:44:41",
+    "scraped_at": "23/12/2026 04:04:07",
     "order_id": "PN-1275#S12696",
     "date": "01/12/2026 11:15",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -10868,7 +11080,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12695",
-    "scraped_at": "23/12/2026 03:45:01",
+    "scraped_at": "23/12/2026 04:04:12",
     "order_id": "PN-1275#S12695",
     "date": "01/12/2026 10:47",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -10945,7 +11157,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12694",
-    "scraped_at": "23/12/2026 03:44:45",
+    "scraped_at": "23/12/2026 04:04:10",
     "order_id": "PN-1275#S12694",
     "date": "01/12/2026 10:40",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -10991,7 +11203,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12693",
-    "scraped_at": "23/12/2026 03:45:05",
+    "scraped_at": "23/12/2026 04:04:16",
     "order_id": "PN-1275#S12693",
     "date": "01/12/2026 10:38",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11098,7 +11310,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12690",
-    "scraped_at": "23/12/2026 03:44:47",
+    "scraped_at": "23/12/2026 04:04:12",
     "order_id": "PN-1275#S12690",
     "date": "30/11/2026 13:06",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11175,7 +11387,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12689",
-    "scraped_at": "23/12/2026 03:45:10",
+    "scraped_at": "23/12/2026 04:04:21",
     "order_id": "PN-1275#S12689",
     "date": "30/11/2026 11:40",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11295,11 +11507,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12680",
-    "scraped_at": "23/12/2026 03:44:51",
+    "scraped_at": "23/12/2026 04:04:16",
     "order_id": "PN-1275#S12680",
     "date": "27/11/2026 16:43",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11402,7 +11614,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12679",
-    "scraped_at": "23/12/2026 03:45:14",
+    "scraped_at": "23/12/2026 04:04:24",
     "order_id": "PN-1275#S12679",
     "date": "27/11/2026 16:06",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11492,7 +11704,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12678",
-    "scraped_at": "23/12/2026 03:44:54",
+    "scraped_at": "23/12/2026 04:04:19",
     "order_id": "PN-1275#S12678",
     "date": "27/11/2026 15:54",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11625,11 +11837,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12673",
-    "scraped_at": "23/12/2026 03:45:18",
+    "scraped_at": "23/12/2026 04:04:28",
     "order_id": "PN-1275#S12673",
     "date": "27/11/2026 11:57",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11719,7 +11931,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12672",
-    "scraped_at": "23/12/2026 03:44:58",
+    "scraped_at": "23/12/2026 04:04:23",
     "order_id": "PN-1275#S12672",
     "date": "27/11/2026 11:39",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11796,7 +12008,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12671",
-    "scraped_at": "23/12/2026 03:45:22",
+    "scraped_at": "23/12/2026 04:04:31",
     "order_id": "PN-1275#S12671",
     "date": "27/11/2026 09:30",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11873,7 +12085,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12670",
-    "scraped_at": "23/12/2026 03:45:02",
+    "scraped_at": "23/12/2026 04:04:26",
     "order_id": "PN-1275#S12670",
     "date": "26/11/2026 17:20",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -11950,7 +12162,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12669",
-    "scraped_at": "23/12/2026 03:45:26",
+    "scraped_at": "23/12/2026 04:04:35",
     "order_id": "PN-1275#S12669",
     "date": "26/11/2026 16:52",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12027,7 +12239,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12667",
-    "scraped_at": "23/12/2026 03:45:06",
+    "scraped_at": "23/12/2026 04:04:29",
     "order_id": "PN-1275#S12667",
     "date": "26/11/2026 16:15",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12147,11 +12359,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12657",
-    "scraped_at": "23/12/2026 03:45:29",
+    "scraped_at": "23/12/2026 04:04:38",
     "order_id": "PN-1275#S12657",
     "date": "26/11/2026 14:32",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12228,7 +12440,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12656",
-    "scraped_at": "23/12/2026 03:45:10",
+    "scraped_at": "23/12/2026 04:04:33",
     "order_id": "PN-1275#S12656",
     "date": "26/11/2026 14:30",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -12274,7 +12486,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12655",
-    "scraped_at": "23/12/2026 03:45:33",
+    "scraped_at": "23/12/2026 04:04:42",
     "order_id": "PN-1275#S12655",
     "date": "26/11/2026 14:25",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12351,7 +12563,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12654",
-    "scraped_at": "23/12/2026 03:45:12",
+    "scraped_at": "23/12/2026 04:04:35",
     "order_id": "PN-1275#S12654",
     "date": "26/11/2026 14:17",
     "status": "สถานะ: มีสินค้ายกเลิก",
@@ -12410,7 +12622,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12653",
-    "scraped_at": "23/12/2026 03:45:37",
+    "scraped_at": "23/12/2026 04:04:45",
     "order_id": "PN-1275#S12653",
     "date": "26/11/2026 14:15",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12543,7 +12755,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12647",
@@ -12590,11 +12802,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12646",
-    "scraped_at": "23/12/2026 03:45:14",
+    "scraped_at": "23/12/2026 04:04:36",
     "order_id": "PN-1275#S12646",
     "date": "25/11/2026 16:24",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12671,7 +12883,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12644",
-    "scraped_at": "23/12/2026 03:45:41",
+    "scraped_at": "23/12/2026 04:04:49",
     "order_id": "PN-1275#S12644",
     "date": "25/11/2026 15:36",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12774,7 +12986,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12643",
-    "scraped_at": "23/12/2026 03:45:17",
+    "scraped_at": "23/12/2026 04:04:40",
     "order_id": "PN-1275#S12643",
     "date": "25/11/2026 14:20",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12851,7 +13063,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12640",
-    "scraped_at": "23/12/2026 03:45:45",
+    "scraped_at": "23/12/2026 04:04:52",
     "order_id": "PN-1275#S12640",
     "date": "24/11/2026 17:00",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -12941,7 +13153,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12639",
-    "scraped_at": "23/12/2026 03:45:21",
+    "scraped_at": "23/12/2026 04:04:43",
     "order_id": "PN-1275#S12639",
     "date": "24/11/2026 16:55",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -13061,11 +13273,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12637",
-    "scraped_at": "23/12/2026 03:45:49",
+    "scraped_at": "23/12/2026 04:04:56",
     "order_id": "PN-1275#S12637",
     "date": "24/11/2026 16:49",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -13142,7 +13354,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12625",
-    "scraped_at": "23/12/2026 03:45:25",
+    "scraped_at": "23/12/2026 04:04:47",
     "order_id": "PN-1275#S12625",
     "date": "23/11/2026 12:54",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -13245,7 +13457,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12616",
-    "scraped_at": "23/12/2026 03:45:53",
+    "scraped_at": "23/12/2026 04:04:59",
     "order_id": "PN-1275#S12616",
     "date": "21/11/2026 11:05",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -13322,7 +13534,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12615",
-    "scraped_at": "23/12/2026 03:45:29",
+    "scraped_at": "23/12/2026 04:04:50",
     "order_id": "PN-1275#S12615",
     "date": "21/11/2026 11:03",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -13399,7 +13611,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12614",
-    "scraped_at": "23/12/2026 03:45:56",
+    "scraped_at": "23/12/2026 04:05:03",
     "order_id": "PN-1275#S12614",
     "date": "21/11/2026 10:36",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -13567,7 +13779,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12612",
-    "scraped_at": "23/12/2026 03:45:33",
+    "scraped_at": "23/12/2026 04:04:54",
     "order_id": "PN-1275#S12612",
     "date": "20/11/2026 12:01",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -13683,7 +13895,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12611",
-    "scraped_at": "23/12/2026 03:46:01",
+    "scraped_at": "23/12/2026 04:05:07",
     "order_id": "PN-1275#S12611",
     "date": "20/11/2026 11:57",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -13842,7 +14054,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12599",
@@ -13941,11 +14153,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12598",
-    "scraped_at": "23/12/2026 03:45:37",
+    "scraped_at": "23/12/2026 04:04:57",
     "order_id": "PN-1275#S12598",
     "date": "18/11/2026 09:54",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -14048,7 +14260,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12597",
-    "scraped_at": "23/12/2026 03:46:05",
+    "scraped_at": "23/12/2026 04:05:10",
     "order_id": "PN-1275#S12597",
     "date": "18/11/2026 09:51",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -14198,7 +14410,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12593",
-    "scraped_at": "23/12/2026 03:45:41",
+    "scraped_at": "23/12/2026 04:05:01",
     "order_id": "PN-1275#S12593",
     "date": "17/11/2026 16:50",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -14275,7 +14487,7 @@
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12592",
-    "scraped_at": "23/12/2026 03:46:13",
+    "scraped_at": "23/12/2026 04:05:17",
     "order_id": "PN-1275#S12592",
     "date": "17/11/2026 16:11",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -14434,11 +14646,11 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12588",
-    "scraped_at": "23/12/2026 03:45:45",
+    "scraped_at": "23/12/2026 04:05:05",
     "order_id": "PN-1275#S12588",
     "date": "17/11/2026 13:41",
     "status": "สถานะ: สั่งซื้อสำเร็จ",
@@ -14588,7 +14800,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:16"
+    "shipping_scraped_at": "23/12/2026 04:05:21"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12586",
@@ -14692,7 +14904,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:45:48"
+    "shipping_scraped_at": "23/12/2026 04:05:08"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12585",
@@ -14783,7 +14995,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:19"
+    "shipping_scraped_at": "23/12/2026 04:05:23"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12578",
@@ -14874,7 +15086,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:45:51"
+    "shipping_scraped_at": "23/12/2026 04:05:11"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12577",
@@ -14952,7 +15164,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:21"
+    "shipping_scraped_at": "23/12/2026 04:05:25"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12576",
@@ -15073,7 +15285,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:45:53"
+    "shipping_scraped_at": "23/12/2026 04:05:13"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12575",
@@ -15162,7 +15374,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:23"
+    "shipping_scraped_at": "23/12/2026 04:05:27"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12558",
@@ -15279,7 +15491,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:26"
+    "shipping_scraped_at": "23/12/2026 04:05:29"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12559",
@@ -15370,7 +15582,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:45:57"
+    "shipping_scraped_at": "23/12/2026 04:05:16"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12557",
@@ -15461,7 +15673,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:00"
+    "shipping_scraped_at": "23/12/2026 04:05:19"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12556",
@@ -15569,7 +15781,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:28"
+    "shipping_scraped_at": "23/12/2026 04:05:32"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12555",
@@ -15677,7 +15889,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:02"
+    "shipping_scraped_at": "23/12/2026 04:05:21"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12552",
@@ -15755,7 +15967,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:32"
+    "shipping_scraped_at": "23/12/2026 04:05:35"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12551",
@@ -15846,7 +16058,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:06"
+    "shipping_scraped_at": "23/12/2026 04:05:25"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12550",
@@ -15923,7 +16135,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:35"
+    "shipping_scraped_at": "23/12/2026 04:05:38"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12545",
@@ -16001,7 +16213,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:09"
+    "shipping_scraped_at": "23/12/2026 04:05:27"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12544",
@@ -16135,7 +16347,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:37"
+    "shipping_scraped_at": "23/12/2026 04:05:40"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12538",
@@ -16213,7 +16425,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:11"
+    "shipping_scraped_at": "23/12/2026 04:05:29"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12533",
@@ -16304,7 +16516,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:41"
+    "shipping_scraped_at": "23/12/2026 04:05:44"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12532",
@@ -16395,7 +16607,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:13"
+    "shipping_scraped_at": "23/12/2026 04:05:31"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12531",
@@ -16512,7 +16724,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:43"
+    "shipping_scraped_at": "23/12/2026 04:05:46"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12530",
@@ -16559,7 +16771,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12527",
@@ -16637,7 +16849,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:15"
+    "shipping_scraped_at": "23/12/2026 04:05:33"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12525",
@@ -16745,7 +16957,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:46"
+    "shipping_scraped_at": "23/12/2026 04:05:48"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12523",
@@ -16853,7 +17065,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:18"
+    "shipping_scraped_at": "23/12/2026 04:05:35"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12516",
@@ -16931,7 +17143,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:50"
+    "shipping_scraped_at": "23/12/2026 04:05:52"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12515",
@@ -17100,7 +17312,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:22"
+    "shipping_scraped_at": "23/12/2026 04:05:39"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12514",
@@ -17225,7 +17437,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12513",
@@ -17327,7 +17539,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:52"
+    "shipping_scraped_at": "23/12/2026 04:05:54"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12508",
@@ -17478,7 +17690,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12507",
@@ -17582,7 +17794,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:24"
+    "shipping_scraped_at": "23/12/2026 04:05:42"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12506",
@@ -17629,7 +17841,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12505",
@@ -17720,7 +17932,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:55"
+    "shipping_scraped_at": "23/12/2026 04:05:57"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12504",
@@ -17798,7 +18010,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:26"
+    "shipping_scraped_at": "23/12/2026 04:05:44"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12492",
@@ -17876,7 +18088,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:57"
+    "shipping_scraped_at": "23/12/2026 04:05:59"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12489",
@@ -18045,7 +18257,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:29"
+    "shipping_scraped_at": "23/12/2026 04:05:46"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12488",
@@ -18092,7 +18304,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:59"
+    "shipping_scraped_at": "23/12/2026 04:06:01"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12487",
@@ -18213,7 +18425,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:31"
+    "shipping_scraped_at": "23/12/2026 04:05:48"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12483",
@@ -18273,7 +18485,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12482",
@@ -18394,7 +18606,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:00"
+    "shipping_scraped_at": "23/12/2026 04:06:02"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12481",
@@ -18472,7 +18684,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:35"
+    "shipping_scraped_at": "23/12/2026 04:05:52"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12480",
@@ -18584,7 +18796,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12479",
@@ -18686,7 +18898,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:04"
+    "shipping_scraped_at": "23/12/2026 04:06:06"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12472",
@@ -18764,7 +18976,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:38"
+    "shipping_scraped_at": "23/12/2026 04:05:54"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12471",
@@ -18842,7 +19054,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:06"
+    "shipping_scraped_at": "23/12/2026 04:06:08"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12470",
@@ -19019,7 +19231,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:40"
+    "shipping_scraped_at": "23/12/2026 04:05:57"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12469",
@@ -19188,7 +19400,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:09"
+    "shipping_scraped_at": "23/12/2026 04:06:10"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12468",
@@ -19287,7 +19499,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12466",
@@ -19365,7 +19577,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:46"
+    "shipping_scraped_at": "23/12/2026 04:06:02"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12457",
@@ -19411,7 +19623,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12456",
@@ -19458,7 +19670,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12455",
@@ -19536,7 +19748,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:11"
+    "shipping_scraped_at": "23/12/2026 04:06:12"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12453",
@@ -19627,7 +19839,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:48"
+    "shipping_scraped_at": "23/12/2026 04:06:05"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12452",
@@ -19787,7 +19999,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:13"
+    "shipping_scraped_at": "23/12/2026 04:06:14"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12451",
@@ -19917,7 +20129,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:51"
+    "shipping_scraped_at": "23/12/2026 04:06:07"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12450",
@@ -19995,7 +20207,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:18"
+    "shipping_scraped_at": "23/12/2026 04:06:18"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12449",
@@ -20073,7 +20285,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:53"
+    "shipping_scraped_at": "23/12/2026 04:06:09"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12447",
@@ -20203,7 +20415,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:20"
+    "shipping_scraped_at": "23/12/2026 04:06:20"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12446",
@@ -20289,7 +20501,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12445",
@@ -20497,7 +20709,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:55"
+    "shipping_scraped_at": "23/12/2026 04:06:11"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12444",
@@ -20605,7 +20817,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:22"
+    "shipping_scraped_at": "23/12/2026 04:06:23"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12443",
@@ -20683,7 +20895,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:46:58"
+    "shipping_scraped_at": "23/12/2026 04:06:13"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12442",
@@ -20761,7 +20973,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:26"
+    "shipping_scraped_at": "23/12/2026 04:06:26"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12440",
@@ -20869,7 +21081,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:00"
+    "shipping_scraped_at": "23/12/2026 04:06:16"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12439",
@@ -20947,7 +21159,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:29"
+    "shipping_scraped_at": "23/12/2026 04:06:29"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12436",
@@ -20994,7 +21206,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:04"
+    "shipping_scraped_at": "23/12/2026 04:06:19"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12427",
@@ -21041,7 +21253,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:31"
+    "shipping_scraped_at": "23/12/2026 04:06:31"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12426",
@@ -21088,7 +21300,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:05"
+    "shipping_scraped_at": "23/12/2026 04:06:20"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12425",
@@ -21205,7 +21417,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:32"
+    "shipping_scraped_at": "23/12/2026 04:06:31"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12424",
@@ -21335,7 +21547,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:05"
+    "shipping_scraped_at": "23/12/2026 04:06:21"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12423",
@@ -21413,7 +21625,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:34"
+    "shipping_scraped_at": "23/12/2026 04:06:34"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12422",
@@ -21517,7 +21729,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:07"
+    "shipping_scraped_at": "23/12/2026 04:06:23"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12421",
@@ -21595,7 +21807,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:36"
+    "shipping_scraped_at": "23/12/2026 04:06:36"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12420",
@@ -21686,7 +21898,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:10"
+    "shipping_scraped_at": "23/12/2026 04:06:25"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12418",
@@ -21777,7 +21989,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:39"
+    "shipping_scraped_at": "23/12/2026 04:06:38"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12417",
@@ -21868,7 +22080,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:12"
+    "shipping_scraped_at": "23/12/2026 04:06:27"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12416",
@@ -21915,7 +22127,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:41"
+    "shipping_scraped_at": "23/12/2026 04:06:40"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12415",
@@ -21962,7 +22174,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12414",
@@ -22066,7 +22278,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:15"
+    "shipping_scraped_at": "23/12/2026 04:06:29"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12410",
@@ -22113,7 +22325,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:42"
+    "shipping_scraped_at": "23/12/2026 04:06:41"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12409",
@@ -22191,7 +22403,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:17"
+    "shipping_scraped_at": "23/12/2026 04:06:32"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12408",
@@ -22237,7 +22449,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12407",
@@ -22297,7 +22509,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:42"
+    "shipping_scraped_at": "23/12/2026 04:06:41"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12406",
@@ -22388,7 +22600,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:19"
+    "shipping_scraped_at": "23/12/2026 04:06:34"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12403",
@@ -22505,7 +22717,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:43"
+    "shipping_scraped_at": "23/12/2026 04:06:42"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12402",
@@ -22552,7 +22764,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12401",
@@ -22599,7 +22811,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12397",
@@ -22733,7 +22945,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:22"
+    "shipping_scraped_at": "23/12/2026 04:06:36"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12396",
@@ -22822,7 +23034,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:45"
+    "shipping_scraped_at": "23/12/2026 04:06:44"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12395",
@@ -22913,7 +23125,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:26"
+    "shipping_scraped_at": "23/12/2026 04:06:40"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12387",
@@ -23004,7 +23216,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:48"
+    "shipping_scraped_at": "23/12/2026 04:06:46"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12386",
@@ -23194,7 +23406,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:28"
+    "shipping_scraped_at": "23/12/2026 04:06:42"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12385",
@@ -23241,7 +23453,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:50"
+    "shipping_scraped_at": "23/12/2026 04:06:48"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12384",
@@ -23288,7 +23500,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12383",
@@ -23366,7 +23578,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:34"
+    "shipping_scraped_at": "23/12/2026 04:06:47"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12382",
@@ -23444,7 +23656,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:51"
+    "shipping_scraped_at": "23/12/2026 04:06:49"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12380",
@@ -23535,7 +23747,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:53"
+    "shipping_scraped_at": "23/12/2026 04:06:51"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12381",
@@ -23613,7 +23825,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:36"
+    "shipping_scraped_at": "23/12/2026 04:06:50"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12378",
@@ -23660,7 +23872,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:39"
+    "shipping_scraped_at": "23/12/2026 04:06:52"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12375",
@@ -23751,7 +23963,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:55"
+    "shipping_scraped_at": "23/12/2026 04:06:53"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12370",
@@ -23824,7 +24036,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12367",
@@ -23902,7 +24114,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:40"
+    "shipping_scraped_at": "23/12/2026 04:06:52"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12364",
@@ -23960,7 +24172,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:58"
+    "shipping_scraped_at": "23/12/2026 04:06:56"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12363",
@@ -24051,7 +24263,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:42"
+    "shipping_scraped_at": "23/12/2026 04:06:55"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12362",
@@ -24142,7 +24354,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:58"
+    "shipping_scraped_at": "23/12/2026 04:06:56"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12359",
@@ -24233,7 +24445,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:44"
+    "shipping_scraped_at": "23/12/2026 04:06:57"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12357",
@@ -24293,7 +24505,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12352",
@@ -24410,7 +24622,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:01"
+    "shipping_scraped_at": "23/12/2026 04:06:58"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12351",
@@ -24488,7 +24700,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:47"
+    "shipping_scraped_at": "23/12/2026 04:06:59"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12350",
@@ -24535,7 +24747,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:03"
+    "shipping_scraped_at": "23/12/2026 04:07:01"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12338",
@@ -24613,7 +24825,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:49"
+    "shipping_scraped_at": "23/12/2026 04:07:01"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12337",
@@ -24704,7 +24916,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:04"
+    "shipping_scraped_at": "23/12/2026 04:07:01"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12336",
@@ -24795,7 +25007,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:51"
+    "shipping_scraped_at": "23/12/2026 04:07:03"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12335",
@@ -24899,7 +25111,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:06"
+    "shipping_scraped_at": "23/12/2026 04:07:03"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12334",
@@ -24977,7 +25189,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:54"
+    "shipping_scraped_at": "23/12/2026 04:07:06"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12333",
@@ -25085,7 +25297,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:09"
+    "shipping_scraped_at": "23/12/2026 04:07:05"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12332",
@@ -25163,7 +25375,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:56"
+    "shipping_scraped_at": "23/12/2026 04:07:08"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12330",
@@ -25280,7 +25492,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:13"
+    "shipping_scraped_at": "23/12/2026 04:07:09"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12323",
@@ -25397,7 +25609,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:47:58"
+    "shipping_scraped_at": "23/12/2026 04:07:10"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12319",
@@ -25475,7 +25687,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:15"
+    "shipping_scraped_at": "23/12/2026 04:07:11"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12317",
@@ -25561,7 +25773,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12316",
@@ -25639,7 +25851,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:01"
+    "shipping_scraped_at": "23/12/2026 04:07:12"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12313",
@@ -25717,7 +25929,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:17"
+    "shipping_scraped_at": "23/12/2026 04:07:13"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12312",
@@ -25834,7 +26046,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:03"
+    "shipping_scraped_at": "23/12/2026 04:07:14"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12311",
@@ -25925,7 +26137,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:20"
+    "shipping_scraped_at": "23/12/2026 04:07:16"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12310",
@@ -26003,7 +26215,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:06"
+    "shipping_scraped_at": "23/12/2026 04:07:16"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12309",
@@ -26110,7 +26322,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:22"
+    "shipping_scraped_at": "23/12/2026 04:07:18"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12307",
@@ -26201,7 +26413,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:08"
+    "shipping_scraped_at": "23/12/2026 04:07:19"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12306",
@@ -26279,7 +26491,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:26"
+    "shipping_scraped_at": "23/12/2026 04:07:22"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12304",
@@ -26543,7 +26755,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:11"
+    "shipping_scraped_at": "23/12/2026 04:07:21"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12301",
@@ -26621,7 +26833,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:28"
+    "shipping_scraped_at": "23/12/2026 04:07:24"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12300",
@@ -26668,7 +26880,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12294",
@@ -26811,7 +27023,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:15"
+    "shipping_scraped_at": "23/12/2026 04:07:25"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12293",
@@ -26858,7 +27070,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:31"
+    "shipping_scraped_at": "23/12/2026 04:07:26"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12292",
@@ -26949,7 +27161,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:17"
+    "shipping_scraped_at": "23/12/2026 04:07:27"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12291",
@@ -27027,7 +27239,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:31"
+    "shipping_scraped_at": "23/12/2026 04:07:26"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12290",
@@ -27118,7 +27330,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:19"
+    "shipping_scraped_at": "23/12/2026 04:07:29"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12289",
@@ -27321,7 +27533,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12287",
@@ -27425,7 +27637,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:34"
+    "shipping_scraped_at": "23/12/2026 04:07:29"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12286",
@@ -27503,7 +27715,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:22"
+    "shipping_scraped_at": "23/12/2026 04:07:31"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12285",
@@ -27581,7 +27793,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:36"
+    "shipping_scraped_at": "23/12/2026 04:07:31"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12284",
@@ -27844,7 +28056,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:24"
+    "shipping_scraped_at": "23/12/2026 04:07:33"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12283",
@@ -27922,7 +28134,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:38"
+    "shipping_scraped_at": "23/12/2026 04:07:33"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12277",
@@ -28000,7 +28212,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:33"
+    "shipping_scraped_at": "23/12/2026 04:07:42"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12276",
@@ -28078,7 +28290,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:41"
+    "shipping_scraped_at": "23/12/2026 04:07:35"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12275",
@@ -28169,7 +28381,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:36"
+    "shipping_scraped_at": "23/12/2026 04:07:44"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12274",
@@ -28445,7 +28657,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:43"
+    "shipping_scraped_at": "23/12/2026 04:07:38"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12272",
@@ -28536,7 +28748,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:38"
+    "shipping_scraped_at": "23/12/2026 04:07:46"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12271",
@@ -28713,7 +28925,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:52"
+    "shipping_scraped_at": "23/12/2026 04:07:46"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12270",
@@ -28804,7 +29016,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:40"
+    "shipping_scraped_at": "23/12/2026 04:07:49"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12268",
@@ -28882,7 +29094,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:58"
+    "shipping_scraped_at": "23/12/2026 04:07:52"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12263",
@@ -29077,7 +29289,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:43"
+    "shipping_scraped_at": "23/12/2026 04:07:51"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12262",
@@ -29154,7 +29366,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:01"
+    "shipping_scraped_at": "23/12/2026 04:07:54"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12257",
@@ -29232,7 +29444,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:45"
+    "shipping_scraped_at": "23/12/2026 04:07:53"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12256",
@@ -29309,7 +29521,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:03"
+    "shipping_scraped_at": "23/12/2026 04:07:56"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12255",
@@ -29356,7 +29568,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:47"
+    "shipping_scraped_at": "23/12/2026 04:07:55"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12248",
@@ -29434,7 +29646,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:05"
+    "shipping_scraped_at": "23/12/2026 04:07:59"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12225",
@@ -29551,7 +29763,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:48"
+    "shipping_scraped_at": "23/12/2026 04:07:56"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12224",
@@ -29624,7 +29836,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:08"
+    "shipping_scraped_at": "23/12/2026 04:08:01"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12223",
@@ -29713,7 +29925,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:50"
+    "shipping_scraped_at": "23/12/2026 04:07:58"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12222",
@@ -29821,7 +30033,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:08"
+    "shipping_scraped_at": "23/12/2026 04:08:01"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12220",
@@ -29912,7 +30124,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:53"
+    "shipping_scraped_at": "23/12/2026 04:08:00"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12215",
@@ -29989,7 +30201,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:12"
+    "shipping_scraped_at": "23/12/2026 04:08:05"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12214",
@@ -30083,7 +30295,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12213",
@@ -30160,7 +30372,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:55"
+    "shipping_scraped_at": "23/12/2026 04:08:02"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12211",
@@ -30297,7 +30509,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:15"
+    "shipping_scraped_at": "23/12/2026 04:08:07"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12209",
@@ -30344,7 +30556,7 @@
         "tracking_numbers": []
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:57"
+    "shipping_scraped_at": "23/12/2026 04:08:05"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12195",
@@ -30422,7 +30634,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:17"
+    "shipping_scraped_at": "23/12/2026 04:08:10"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12194",
@@ -30467,7 +30679,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12192",
@@ -30568,7 +30780,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:48:58"
+    "shipping_scraped_at": "23/12/2026 04:08:05"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12191",
@@ -30790,7 +31002,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:19"
+    "shipping_scraped_at": "23/12/2026 04:08:12"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12190",
@@ -30835,7 +31047,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12189",
@@ -30913,7 +31125,7 @@
         ]
       }
     ],
-    "shipping_scraped_at": "23/12/2026 03:49:00"
+    "shipping_scraped_at": "23/12/2026 04:08:07"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12188",
@@ -31348,7 +31560,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12171",
@@ -32470,7 +32682,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12136",
@@ -32740,7 +32952,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12131",
@@ -32966,7 +33178,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12122",
@@ -35674,7 +35886,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12071",
@@ -36725,7 +36937,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12052",
@@ -36860,7 +37072,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12050",
@@ -36953,7 +37165,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12049",
@@ -37166,7 +37378,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12039",
@@ -37800,7 +38012,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12030",
@@ -37845,7 +38057,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12029",
@@ -37890,7 +38102,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12017",
@@ -37935,7 +38147,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12016",
@@ -37980,7 +38192,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/12015",
@@ -38826,7 +39038,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11999",
@@ -39051,7 +39263,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11996",
@@ -39371,7 +39583,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11992",
@@ -39428,7 +39640,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11991",
@@ -39888,7 +40100,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11986",
@@ -41067,7 +41279,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11967",
@@ -41112,7 +41324,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11966",
@@ -42208,7 +42420,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11943",
@@ -42471,7 +42683,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11925",
@@ -42737,7 +42949,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11907",
@@ -42794,7 +43006,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11903",
@@ -42839,7 +43051,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11902",
@@ -43008,7 +43220,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11900",
@@ -43077,7 +43289,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11899",
@@ -43134,7 +43346,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11898",
@@ -43355,7 +43567,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11894",
@@ -44318,7 +44530,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11854",
@@ -44363,7 +44575,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11855",
@@ -44801,7 +45013,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11842",
@@ -44846,7 +45058,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11834",
@@ -45003,7 +45215,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11832",
@@ -45320,7 +45532,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11827",
@@ -45565,7 +45777,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11815",
@@ -46310,7 +46522,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11788",
@@ -46379,7 +46591,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11789",
@@ -46424,7 +46636,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11787",
@@ -46593,7 +46805,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11785",
@@ -46780,7 +46992,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11783",
@@ -47728,7 +47940,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11757",
@@ -47964,7 +48176,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11740",
@@ -48019,7 +48231,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11739",
@@ -48486,7 +48698,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11723",
@@ -48869,7 +49081,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11707",
@@ -49202,7 +49414,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11695",
@@ -49283,7 +49495,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11694",
@@ -49492,7 +49704,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11690",
@@ -49898,7 +50110,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11676",
@@ -50629,7 +50841,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11645",
@@ -50886,7 +51098,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11642",
@@ -51007,7 +51219,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11640",
@@ -51064,7 +51276,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11639",
@@ -51121,7 +51333,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11638",
@@ -51469,7 +51681,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11591",
@@ -51614,7 +51826,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11588",
@@ -52599,7 +52811,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11563",
@@ -52944,7 +53156,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11556",
@@ -54120,7 +54332,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11529",
@@ -54341,7 +54553,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11517",
@@ -55410,7 +55622,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11494",
@@ -55467,7 +55679,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11493",
@@ -55524,7 +55736,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11492",
@@ -55569,7 +55781,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11491",
@@ -55883,7 +56095,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11487",
@@ -55940,7 +56152,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11486",
@@ -55997,7 +56209,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11483",
@@ -56054,7 +56266,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11467",
@@ -56311,7 +56523,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11464",
@@ -57490,7 +57702,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11448",
@@ -57611,7 +57823,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11446",
@@ -57692,7 +57904,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11444",
@@ -57736,7 +57948,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11438",
@@ -57804,7 +58016,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11437",
@@ -57885,7 +58097,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11435",
@@ -57954,7 +58166,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11434",
@@ -58059,7 +58271,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11433",
@@ -58488,7 +58700,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11429",
@@ -58773,7 +58985,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11422",
@@ -60070,7 +60282,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11387",
@@ -60115,7 +60327,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11386",
@@ -60483,7 +60695,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11370",
@@ -60528,7 +60740,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11369",
@@ -61444,7 +61656,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11363",
@@ -61661,7 +61873,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11360",
@@ -63504,7 +63716,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11337",
@@ -63549,7 +63761,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11336",
@@ -63681,7 +63893,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11334",
@@ -63736,7 +63948,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11333",
@@ -63878,7 +64090,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11331",
@@ -63935,7 +64147,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11310",
@@ -64452,7 +64664,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11283",
@@ -66154,7 +66366,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11262",
@@ -66682,7 +66894,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11255",
@@ -66781,7 +66993,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11254",
@@ -67471,7 +67683,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11223",
@@ -68020,7 +68232,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11207",
@@ -68077,7 +68289,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11205",
@@ -68423,7 +68635,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11200",
@@ -68807,7 +69019,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11177",
@@ -68864,7 +69076,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11174",
@@ -69104,7 +69316,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11152",
@@ -69269,7 +69481,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11151",
@@ -69339,7 +69551,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11150",
@@ -69432,7 +69644,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11149",
@@ -69477,7 +69689,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11148",
@@ -70171,7 +70383,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11140",
@@ -70333,7 +70545,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11136",
@@ -70552,7 +70764,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11133",
@@ -70597,7 +70809,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11132",
@@ -70642,7 +70854,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11131",
@@ -70687,7 +70899,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11129",
@@ -71164,7 +71376,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11122",
@@ -71908,7 +72120,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11102",
@@ -72633,7 +72845,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11093",
@@ -73617,7 +73829,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11083",
@@ -73749,7 +73961,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11078",
@@ -74237,7 +74449,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11076",
@@ -74356,7 +74568,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11074",
@@ -74626,7 +74838,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11070",
@@ -74746,7 +74958,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11068",
@@ -74941,7 +75153,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11065",
@@ -76772,7 +76984,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11040",
@@ -77184,7 +77396,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11035",
@@ -77476,7 +77688,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11029",
@@ -77532,7 +77744,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11028",
@@ -77613,7 +77825,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/11022",
@@ -78267,7 +78479,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10980",
@@ -78387,7 +78599,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10978",
@@ -78432,7 +78644,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10976",
@@ -78801,7 +79013,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10966",
@@ -79305,7 +79517,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10943",
@@ -79350,7 +79562,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10942",
@@ -79513,7 +79725,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10936",
@@ -80568,7 +80780,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10922",
@@ -81203,7 +81415,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10912",
@@ -81473,7 +81685,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10908",
@@ -82013,7 +82225,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10898",
@@ -82248,7 +82460,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10883",
@@ -82293,7 +82505,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10879",
@@ -82753,7 +82965,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10874",
@@ -83665,7 +83877,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10858",
@@ -84439,7 +84651,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10850",
@@ -84601,7 +84813,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10843",
@@ -84731,7 +84943,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10837",
@@ -84786,7 +84998,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10838",
@@ -84980,7 +85192,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10834",
@@ -85773,7 +85985,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10817",
@@ -85830,7 +86042,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10816",
@@ -86016,7 +86228,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10814",
@@ -86085,7 +86297,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10813",
@@ -86397,7 +86609,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10810",
@@ -86751,7 +86963,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10780",
@@ -86796,7 +87008,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10779",
@@ -87013,7 +87225,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10776",
@@ -87058,7 +87270,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10775",
@@ -87556,7 +87768,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10769",
@@ -88125,7 +88337,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10763",
@@ -88170,7 +88382,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10758",
@@ -89749,7 +89961,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10699",
@@ -89899,7 +90111,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10696",
@@ -92339,7 +92551,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10657",
@@ -92939,7 +93151,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10651",
@@ -93410,7 +93622,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10646",
@@ -93542,7 +93754,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10643",
@@ -93635,7 +93847,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10642",
@@ -93680,7 +93892,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10640",
@@ -93737,7 +93949,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10641",
@@ -93828,7 +94040,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10639",
@@ -93897,7 +94109,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10638",
@@ -93942,7 +94154,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10636",
@@ -93987,7 +94199,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10637",
@@ -94032,7 +94244,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10635",
@@ -94113,7 +94325,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10630",
@@ -94218,7 +94430,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10629",
@@ -94702,7 +94914,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10626",
@@ -94822,7 +95034,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10624",
@@ -94867,7 +95079,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10623",
@@ -95365,7 +95577,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10610",
@@ -95497,7 +95709,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10608",
@@ -95923,7 +96135,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10604",
@@ -95968,7 +96180,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10603",
@@ -96013,7 +96225,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10602",
@@ -96058,7 +96270,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10601",
@@ -96103,7 +96315,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10600",
@@ -96148,7 +96360,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10599",
@@ -96193,7 +96405,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10598",
@@ -96250,7 +96462,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10597",
@@ -96394,7 +96606,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10574",
@@ -96514,7 +96726,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10557",
@@ -96559,7 +96771,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10556",
@@ -96604,7 +96816,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10555",
@@ -96661,7 +96873,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10554",
@@ -96706,7 +96918,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10553",
@@ -96812,7 +97024,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10552",
@@ -96857,7 +97069,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10551",
@@ -96902,7 +97114,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10549",
@@ -96947,7 +97159,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10550",
@@ -96992,7 +97204,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10548",
@@ -97037,7 +97249,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10547",
@@ -97130,7 +97342,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10545",
@@ -97175,7 +97387,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10543",
@@ -97220,7 +97432,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10546",
@@ -97265,7 +97477,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10544",
@@ -97310,7 +97522,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10542",
@@ -97570,7 +97782,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10540",
@@ -97615,7 +97827,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10539",
@@ -97659,7 +97871,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10537",
@@ -97749,7 +97961,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10538",
@@ -97818,7 +98030,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10535",
@@ -98030,7 +98242,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10536",
@@ -98099,7 +98311,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10534",
@@ -98179,7 +98391,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10507",
@@ -98528,7 +98740,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10502",
@@ -98646,7 +98858,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10494",
@@ -98765,7 +98977,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10492",
@@ -99498,7 +99710,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10479",
@@ -101324,7 +101536,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10434",
@@ -101381,7 +101593,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10433",
@@ -101548,7 +101760,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10409",
@@ -101988,7 +102200,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10406",
@@ -102399,7 +102611,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10391",
@@ -102543,7 +102755,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10389",
@@ -102612,7 +102824,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10388",
@@ -102780,7 +102992,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10386",
@@ -102825,7 +103037,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10385",
@@ -103243,7 +103455,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10376",
@@ -103562,7 +103774,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10374",
@@ -103607,7 +103819,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10373",
@@ -103663,7 +103875,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10372",
@@ -103825,7 +104037,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10361",
@@ -106046,7 +106258,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10293",
@@ -106923,7 +107135,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10287",
@@ -107110,7 +107322,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10268",
@@ -107690,7 +107902,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10251",
@@ -108779,7 +108991,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10142",
@@ -109078,7 +109290,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10138",
@@ -109135,7 +109347,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10137",
@@ -109279,7 +109491,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10135",
@@ -110070,7 +110282,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10127",
@@ -110114,7 +110326,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10126",
@@ -110158,7 +110370,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10125",
@@ -110276,7 +110488,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10121",
@@ -110395,7 +110607,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10091",
@@ -110587,7 +110799,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10089",
@@ -110790,7 +111002,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10084",
@@ -110980,7 +111192,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10081",
@@ -111222,7 +111434,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10069",
@@ -111656,7 +111868,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10064",
@@ -112303,7 +112515,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/10055",
@@ -112607,7 +112819,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9998",
@@ -113579,7 +113791,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9987",
@@ -114091,7 +114303,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9972",
@@ -114316,7 +114528,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9958",
@@ -114373,7 +114585,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9957",
@@ -114417,7 +114629,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9956",
@@ -114461,7 +114673,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9953",
@@ -114506,7 +114718,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9952",
@@ -114551,7 +114763,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9951",
@@ -114595,7 +114807,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9949",
@@ -114727,7 +114939,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9938",
@@ -114782,7 +114994,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9937",
@@ -115125,7 +115337,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9932",
@@ -115170,7 +115382,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9931",
@@ -115227,7 +115439,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9929",
@@ -115272,7 +115484,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9927",
@@ -116059,7 +116271,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9864",
@@ -116274,7 +116486,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9862",
@@ -117800,7 +118012,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9825",
@@ -117869,7 +118081,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9824",
@@ -117947,7 +118159,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9823",
@@ -118046,7 +118258,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9822",
@@ -118125,7 +118337,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9754",
@@ -118266,7 +118478,7 @@
         "tracking_numbers": []
       }
     ],
-    "status_scraped_at": "2026-12-23T03:40:55.170454"
+    "status_scraped_at": "2026-12-23T04:00:44.527449"
   },
   {
     "detail_url": "https://member.pkcargo.com/shops/9749",
